@@ -1,5 +1,5 @@
 # JACK's local brain, step 1 (works right away, no training needed).
-# Build it with:   ollama pull qwen2.5:7b-instruct   then   ollama create jack -f Modelfile
+# Build it with:   ollama pull qwen2.5:3b-instruct   then   ollama create jack -f Modelfile
 # Weaker phone or laptop? Change the FROM line to  llama3.2:3b  or  qwen2.5:3b-instruct
 FROM qwen2.5:7b-instruct
 PARAMETER temperature 0.6

@@ -7,3 +7,4 @@ ENV OLLAMA_ORIGINS="*"
 
 COPY ./Modelfile .
 RUN nohup ollama serve > /dev/null2>&1 & sleep 5 && ollama create jack -f Modelfile
+CMD ["ollama","serve"]

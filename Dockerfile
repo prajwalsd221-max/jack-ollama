@@ -7,4 +7,4 @@ ENV OLLAMA_ORIGINS="*"
 
 COPY ./Modelfile .
 RUN ollama serve & \
-    sleep—5 ollama create jack from modelfile
+    sleep —5 ollama create jack from modelfile
